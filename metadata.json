@@ -1,0 +1,10 @@
+{
+  "name": "Leaf4love GrowFlow",
+  "description": "Android-klar growlog, VPD/DLI-beregner, RO-gødningsskema, Inkbird-data, QR-planteskilte og Plantedoktor.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
